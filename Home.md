@@ -8,3 +8,9 @@ The EMF Diff/Merge project is part of [EMF](http://www.eclipse.org/projects/proj
 ## User manual
 * [User Guide](https://github.com/eclipse/org.eclipse.emf.diffmerge.core/blob/master/doc/org.eclipse.emf.diffmerge.doc/src/EMF-DiffMerge.mediawiki)
 
+## Releases ##
+* [Releases](https://github.com/eclipse/org.eclipse.emf.diffmerge.core/releases)
+
+## Links ##
+* [Jenkins](https://ci.eclipse.org/diffmerge)
+* [Project page](https://projects.eclipse.org/projects/modeling.emf.diffmerge)
